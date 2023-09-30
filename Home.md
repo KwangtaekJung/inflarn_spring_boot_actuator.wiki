@@ -1,1 +1,56 @@
-Welcome to the inflarn_spring_boot_actuator wiki!
+# [Wiki Home](https://github.com/KwangtaekJung/KwangtaekJung.github.io/wiki)
+
+## 섹션 0. 실습 프로젝트 생성 및 강의 개요
+3
+강 ∙ 19분
+프로젝트 생성
+08 : 00
+공식 가이드 페이지, 의존성 라이브러리
+11 : 13
+[강의 자료](https://www.inflearn.com/course/spring-boot-actuator-%ED%8C%8C%ED%97%A4%EC%B9%98%EA%B8%B0/unit/162656)
+
+## 섹션 1. actuator 기본 설정과 다양한 endpoint
+4
+강 ∙ 2시간 14분
+endpoints 설정
+25 : 48
+custom endpoint 생성
+35 : 40
+health endpoint
+25 : 34
+info endpoint
+47 : 36
+
+## 섹션 2. metrics endpoint
+8
+강 ∙ 2시간 28분
+metrics endpoint 개요
+26 : 35
+Counter
+37 : 37
+metrics tags #1
+17 : 25
+metrics tags #2
+10 : 24
+Gauge
+14 : 24
+Timer #1
+19 : 16
+Timer #2
+16 : 10
+Metrics 정리
+06 : 38
+
+## 섹션 3. spring boot admin 연동
+2
+강 ∙ 23분
+spring boot admin 연동
+19 : 49
+spring boot admin 연동 #2
+03 : 34
+
+## 섹션 4. 마무리
+1
+강 ∙ 2분
+마무리
+02 : 54

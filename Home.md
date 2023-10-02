@@ -27,7 +27,8 @@
 ## 섹션 2. metrics endpoint
 8강 ∙ 2시간 28분
 - metrics endpoint 개요
-26 : 35
+  - MeterBinder
+  - Gauge
 - Counter
 37 : 37
 - metrics tags #1

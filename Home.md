@@ -16,6 +16,16 @@
 - health endpoint
 25 : 34
 - info endpoint
+  - build 
+    - default: true
+    - build-info.properties 파일 필요
+  - env
+    - `info.` 로 시작하는 환경 변수만 노출됨.
+  - git
+    - default: true
+    - git.properties 파일 필요함.
+  - java
+  - os
 47 : 36
 
 ## 섹션 2. metrics endpoint

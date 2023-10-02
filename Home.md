@@ -27,22 +27,18 @@
 ## 섹션 2. metrics endpoint
 8강 ∙ 2시간 28분
 - metrics endpoint 개요
-  - MeterBinder
-  - Gauge
+  - Custom Metric: MeterBinder + Gauge
 - Counter
-37 : 37
+  - Counter.builder() 사용
+  - FunctionCounter.builder() 사용
+  - @Counted 사용
 - metrics tags #1
-17 : 25
 - metrics tags #2
-10 : 24
 - Gauge
-14 : 24
+  - Counter api에는 increment 메서드만 제공됨.
 - Timer #1
-19 : 16
 - Timer #2
-16 : 10
 - Metrics 정리
-06 : 38
 
 ## 섹션 3. spring boot admin 연동
 2강 ∙ 23분

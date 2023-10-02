@@ -10,11 +10,8 @@
 ## 섹션 1. actuator 기본 설정과 다양한 endpoint
 4강 ∙ 2시간 14분
 -endpoints 설정
-25 : 48
 - custom endpoint 생성
-35 : 40
 - health endpoint
-25 : 34
 - info endpoint
   - build 
     - default: true
@@ -26,7 +23,6 @@
     - git.properties 파일 필요함.
   - java
   - os
-47 : 36
 
 ## 섹션 2. metrics endpoint
 8강 ∙ 2시간 28분
